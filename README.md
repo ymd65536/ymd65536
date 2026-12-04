@@ -134,6 +134,7 @@ AWS Lambda、Azure Functions、Google Cloudのサーバレス技術を中心に�
 
 | 年月日     | 内容|資料|Docswell|
 | :--------- | :------ |:---|:----|
+| 2026.12.23 | [Growth Builders Hub #2 超re:Cap LT大会 AWS・Microsoft！](https://trainocate.connpass.com/event/411406/)| - | - |
 | 2026.12.03 | [（登壇）Milvus Meetup Tokyo #3 - ベクトル検索・RAG・AIエージェントメモリを本番へ](https://milvus.connpass.com/event/412862/) | [ベクトル検索に専用DBは必要か](https://www.docswell.com/s/ymd65536/KE1211-2026-12-03) | - |
 | 2026.11.27 | [（運営と登壇）Microsoft Ignite 2026 recap](https://irettechlabo.connpass.com/event/413778/)| - | - |
 | 2026.11.05 | [（登壇）【After Party】db tech showcase 2026 登壇者と語る、分散DBのリアル](https://oceanbase.connpass.com/event/407887/)| - |[データベースを統合すれば、運用は楽になるのか](https://www.docswell.com/s/ymd65536/53JV1P-2026-11-08)|
