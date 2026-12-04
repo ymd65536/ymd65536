@@ -134,6 +134,8 @@ AWS Lambda、Azure Functions、Google Cloudのサーバレス技術を中心に�
 
 | 年月日     | 内容|資料|Docswell|
 | :--------- | :------ |:---|:----|
+| 2026.12.03 | [Milvus Meetup Tokyo #3 - ベクトル検索・RAG・AIエージェントメモリを本番へ](https://milvus.connpass.com/event/412862/) | [ベクトル検索に専用DBは必要か](https://www.docswell.com/s/ymd65536/KE1211-2026-12-03) | - |
+| 2026.11.27 | [Microsoft Ignite 2026 recap](https://irettechlabo.connpass.com/event/413778/)| - | - |
 | 2026.11.05 | [（登壇）【After Party】db tech showcase 2026 登壇者と語る、分散DBのリアル](https://oceanbase.connpass.com/event/407887/)| - |[データベースを統合すれば、運用は楽になるのか](https://www.docswell.com/s/ymd65536/53JV1P-2026-11-08)|
 | 2026.10.24 | [（運営と登壇）.NETラボ 勉強会 2026年10月](https://dotnetlab.connpass.com/event/400124/) | - |
 | 2026.10.22 | [（登壇）Copilot CLI × DevOps - Avanade Japan](https://avanadejapantech.connpass.com/event/406658/) | - |
